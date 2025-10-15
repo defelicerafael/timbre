@@ -1,0 +1,42 @@
+{
+  "buildingName": "Edificio Central",
+  "prompt": "Selecciona el departamento para iniciar la llamada",
+  "floors": [
+    {
+      "floor": 1,
+      "apartments": [
+        { "label": "A", "phoneNumber": "+54 9 11 5555-1001", "residentName": "Lopez" },
+        { "label": "B", "phoneNumber": "+54 9 11 5555-1002", "residentName": "Pérez" },
+        { "label": "C", "phoneNumber": "+54 9 11 5555-1003" },
+        { "label": "D", "phoneNumber": "+54 9 11 5555-1004" }
+      ]
+    },
+    {
+      "floor": 2,
+      "apartments": [
+        { "label": "A", "phoneNumber": "+54 9 11 5555-2001" },
+        { "label": "B", "phoneNumber": "+54 9 11 5555-2002" },
+        { "label": "C", "phoneNumber": "+54 9 11 5555-2003" },
+        { "label": "D", "phoneNumber": "+54 9 11 5555-2004" }
+      ]
+    },
+    {
+      "floor": 3,
+      "apartments": [
+        { "label": "A", "phoneNumber": "+54 9 11 5555-3001" },
+        { "label": "B", "phoneNumber": "+54 9 11 5555-3002" },
+        { "label": "C", "phoneNumber": "+54 9 11 5555-3003" },
+        { "label": "D", "phoneNumber": "+54 9 11 5555-3004" }
+      ]
+    },
+    {
+      "floor": 4,
+      "apartments": [
+        { "label": "A", "phoneNumber": "+54 9 11 5555-4001" },
+        { "label": "B", "phoneNumber": "+54 9 11 5555-4002" },
+        { "label": "C", "phoneNumber": "+54 9 11 5555-4003" },
+        { "label": "D", "phoneNumber": "+54 9 11 5555-4004" }
+      ]
+    }
+  ]
+}

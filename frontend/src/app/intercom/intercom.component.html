@@ -1,0 +1,26 @@
+<header class="header">
+  <div>
+    <h1>{{ buildingName() }}</h1>
+    <p>{{ prompt() }}</p>
+  </div>
+</header>
+
+<nav class="floors" *ngIf="floors().length > 1">
+  <button
+    type="button"
+    class="floor-button"
+    *ngFor="let floor of floors(); let i = index"
+    [class.selected]="selectedFloor()?.floor === floor.floor"
+    (click)="selectFloor(i)"
+  >
+    Piso {{ floor.floor }}
+  </button>
+</nav>
+
+<section class="apartments" *ngIf="selectedFloor() as floor">
+  <article class="apartment-card" *ngFor="let apartment of floor.apartments">
+    <h2>{{ floor.floor }}{{ apartment.label }}</h2>
+    <p *ngIf="apartment.residentName">{{ apartment.residentName }}</p>
+    <a class="call" [href]="telLink(apartment)">Llamar</a>
+  </article>
+</section>
