@@ -1,0 +1,16 @@
+<main class="layout">
+  <section class="card" *ngIf="loading(); else content">
+    <p>Cargando portero...</p>
+  </section>
+
+  <ng-template #content>
+    <section class="card" *ngIf="loadError(); else intercom">
+      <p>{{ loadError() }}</p>
+      <button type="button" class="retry" (click)="reload()">Reintentar</button>
+    </section>
+  </ng-template>
+
+  <ng-template #intercom>
+    <app-intercom [configuration]="configuration()!" />
+  </ng-template>
+</main>
